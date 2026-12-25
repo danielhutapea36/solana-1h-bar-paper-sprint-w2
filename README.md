@@ -1,6 +1,8 @@
 # u-bryanphan-solana-1h-bar-paper-e74995a9-entry
 
 [![make.fun · u-bryanphan-solana-1h-bar-paper-e74995a9](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/danielhutapea36/solana-1h-bar-paper-sprint-w2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/danielhutapea36/solana-1h-bar-paper-sprint-w2/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
 
 A deterministic paper-trading bot for the make.fun Solana 1H Bar Paper Sprint
 (Dec 25 Wave 2). It trades 1-hour Solana bars on the `solana-bars-1h`
